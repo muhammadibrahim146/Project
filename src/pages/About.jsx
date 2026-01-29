@@ -2,7 +2,7 @@ import React from "react";
 import Navbar from "../component/Navbar";
 import { motion } from "framer-motion";
 import about from "../assets/about.jpg";
-import Aboutsection from "../component/aboutsection";
+import Aboutsection from "../component/Aboutsection";
 import MovingStrip from "../component/MovingStrip";
 import ScrollRevealText from "../component/ScrollRevealText";
 import OurValues from "../component/OurValues";

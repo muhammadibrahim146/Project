@@ -63,7 +63,7 @@ const Section1 = () => {
     < motion.div {...fadeUpDelay(0.8)} className="flex flex-col lg:flex-row gap-10 lg:gap-16 mt-20 items-center md:items-start">
       
       {/* ================= Image Section ================= */}
-      <div className="relative flex lg:ml-0 md:ml-10 lg:-mt-12">
+      <div className="relative flex lg:ml-0 md:ml-10 lg:mt-4">
         
         {/* Rectangle Image (Floating Up) */}
         <motion.img
